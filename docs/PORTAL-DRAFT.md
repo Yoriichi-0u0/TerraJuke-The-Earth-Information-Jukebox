@@ -90,7 +90,7 @@ And in **Validity**, replace the last sentence with: "155 unit tests and 193 bro
 
 - **Code and documentation:** written with AI coding assistants under the team's direction: Anthropic Claude
   (Claude Code) for most of the application, tests and documentation, and OpenAI Codex/ChatGPT in earlier development
-  and for review comments. The team (Chia Yuen Kai and Jacy Chiong Yet Suu) chose the concept, the NASA sources and
+  and for review comments. The team (Chia_0u0 and Jacy Chiong Yet Suu) chose the concept, the NASA sources and
   every product decision; decisions are logged in `docs/DECISION-LOG.md`.
 - **Images:** the TerraJuke icon/artwork and the vinyl record surface were generated with ChatGPT image generation.
   Each carries a visible "AI-GENERATED" watermark or "AI" badge; provenance in `public/brand/` and `public/art/`.

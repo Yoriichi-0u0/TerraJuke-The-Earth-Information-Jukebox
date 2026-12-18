@@ -1,7 +1,7 @@
 # TerraJuke: The Earth Information Jukebox, submission draft
 
 **Challenge:** The Earth Information Jukebox, NASA Space Apps 2026.
-**Team:** BoboMimi. Chia Yuen Kai (leader, `Chia_0u0`) and Jacy Chiong Yet Suu (`jacychiongys`).
+**Team:** BoboMimi. Chia_0u0 (leader) and Jacy Chiong Yet Suu (`jacychiongys`).
 **Live:** https://terrajuke.vercel.app · **Code:** https://github.com/Yoriichi-0u0/TerraJuke-The-Earth-Information-Jukebox
 
 Status: updated 15 November 2026, 19:10 MYT, for TerraJuke 10.4.0 (live). The team submitted on the Space Apps portal at 16:56 MYT (see [SUBMISSION-CHECKLIST.md](SUBMISSION-CHECKLIST.md)); this file describes the app as deployed and is not evidence of any user study.

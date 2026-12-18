@@ -18,7 +18,7 @@ everything that can be checked without signing in to the portal:
 | 8 | Everything in English | ✅ | App is English only; video has English captions |
 | 9 | Eligibility | ✅ | This repository is the submission (DECISION-LOG, 14 Nov 21:10; Jacy) |
 | 10 | Submitted project page shows **this** project (checked 19:20 in the signed-in browser pane, read-only, at Jacy's request) | ✅ | Team page `spaceappschallenge.org/2026/find-a-team/bobomimi/?tab=project`: title "TerraJuke: The Earth Information Jukebox"; summary, Project Demonstration https://youtu.be/bZC6O_t4LHc, Project https://terrajuke.vercel.app, details with the code link, SI text, NASA data and references all match [PORTAL-DRAFT.md](PORTAL-DRAFT.md). The 14 Nov draft text is gone. The page is also public signed out (title and both links served) |
-| 11 | Team, event, challenge | ✅ | Members: Chia Yuen Kai (owner) and Jacy Chiong; Local Event Bintulu, Malaysia; challenge The Earth Information Jukebox; profile shows "Projects Submitted: 1" |
+| 11 | Team, event, challenge | ✅ | Members: the team leader (owner) and Jacy Chiong; Local Event Bintulu, Malaysia; challenge The Earth Information Jukebox; profile shows "Projects Submitted: 1" |
 
 **Still for a person (Claude cannot see the signed-in portal):**
 
@@ -39,7 +39,7 @@ everything that can be checked without signing in to the portal:
   SVS 5313). Make sure the submitted page shows **this** project: name "TerraJuke: The Earth Information Jukebox",
   Final Project https://terrajuke.vercel.app, Demo https://youtu.be/bZC6O_t4LHc, and the summary, description,
   SI, NASA data and references from [PORTAL-DRAFT.md](PORTAL-DRAFT.md).
-- [x] Team roster (Chia Yuen Kai, Jacy Chiong Yet Suu), Local Event Bintulu, challenge *The Earth Information
+- [x] Team roster (Chia_0u0, Jacy Chiong Yet Suu), Local Event Bintulu, challenge *The Earth Information
   Jukebox* (row 11).
 - [ ] **SSC, before 21:00:** team photo posted in Discord `#team-photo`.
 - [ ] Open the video in a private window and turn on subtitles: English subtitles appear.
@@ -99,7 +99,7 @@ Paste from [`docs/PORTAL-DRAFT.md`](PORTAL-DRAFT.md), field by field:
 - [ ] NASA Data (SVS 5190, 5313, 5046, 3912, 5669, 5450, 5011; GISTEMP v4)
 - [ ] Space Agency Partner Data and Other References (JAXA AMSR2 via SVS 5046; NSIDC; Natural Earth; libraries)
 - [ ] Everything in English
-- [ ] Team roster correct (Chia Yuen Kai, Jacy Chiong Yet Suu), Local Event Bintulu, challenge *The Earth Information Jukebox*
+- [ ] Team roster correct (Chia_0u0, Jacy Chiong Yet Suu), Local Event Bintulu, challenge *The Earth Information Jukebox*
 - [x] Press **Submit for Judging** and **wait for the success message**. Take a screenshot of it. Done: "Project Submitted for Judging", last submitted **15 November 2026, 16:56** (screenshot kept by Chia, not in the repo).
 - [x] Submitted 15 Nov 2026 16:56 MYT with https://terrajuke.vercel.app and https://youtu.be/bZC6O_t4LHc. Note the time and the live version (TerraJuke 10.1.0 or later) in `project-library/challenge-plan/TerraJuke-Submission-Tracker-2026.md`.
 
