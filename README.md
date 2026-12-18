@@ -23,7 +23,7 @@ The pages are Home (`/`, an introduction with a guided "how to listen" tour), Li
 
 | Team BoboMimi | Role | Username |
 | --- | --- | --- |
-| Chia Yuen Kai | Team leader | Chia_0u0 |
+| Chia_0u0 | Team leader | Chia_0u0 |
 | Jacy Chiong Yet Suu | Team member | jacychiongys |
 
 ## Run

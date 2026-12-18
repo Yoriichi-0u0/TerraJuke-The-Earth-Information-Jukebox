@@ -8,7 +8,7 @@ headline in a condensed bold face (Bahnschrift, DIN Condensed or Futura), the wo
 
 - **TERRAJUKE**
 - The Earth Information Jukebox
-- Team BoboMimi · Chia Yuen Kai and Jacy Chiong Yet Suu
+- Team BoboMimi · Chia_0u0 and Jacy Chiong Yet Suu
 - NASA Space Apps Challenge 2026
 
 ## Card 2: end (0:25–0:30)

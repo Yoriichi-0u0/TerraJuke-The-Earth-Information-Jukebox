@@ -81,7 +81,7 @@ Branch `codex/climate-spiral-validation`, stacked on PR #15 (`1b9d48e`). The can
 
 ## First visit: 10–12 minutes, without coaching
 
-Use the exact candidate SHA, an anonymous participant code, and a non-private supplied image (the synthetic gradient fixture is sufficient). Note device/model, OS, browser/version, language, theme and audio output. Explain that the interface is being tested, participation is optional and they may stop. Get permission for notes; do not record audio/video by default. Jacy/Yuen Kai can rehearse this protocol, but familiar team members are not first-time participants.
+Use the exact candidate SHA, an anonymous participant code, and a non-private supplied image (the synthetic gradient fixture is sufficient). Note device/model, OS, browser/version, language, theme and audio output. Explain that the interface is being tested, participation is optional and they may stop. Get permission for notes; do not record audio/video by default. Jacy and Chia can rehearse this protocol, but familiar team members are not first-time participants.
 
 Give one task at a time. Record unassisted completion, actual help, observed confusion and the participant's own words. Measure elapsed time only if actually timed; leave unobserved fields blank. Ask interpretation questions before explaining the answer. The rubric below is for the observer, not a script to teach before the task.
 
@@ -99,7 +99,7 @@ Finish with: “What felt clear, confusing or tiring? What would you try next?�
 
 ## Listening review: 4–5 minutes, deferred
 
-Use real listeners, including separate notes from Jacy and Yuen Kai if they participate. Keep the same output device and a comfortable listener-chosen level; no microphone, private recording processing or automatic collection is needed.
+Use real listeners, including separate notes from Jacy and Chia if they participate. Keep the same output device and a comfortable listener-chosen level; no microphone, private recording processing or automatic collection is needed.
 
 1. Play brief excerpts from the four curated records; vary the order between listeners. Keep hardware/app volume fixed unless the listener needs to change it, and note that change. Do not treat matching volume percentages as equal acoustic loudness.
 2. Compare Climate Side A / Side B, then the same measurement sequence with Hear Data Only. Ask whether the data melody remains identifiable; do not reveal an expected preference.

@@ -13,6 +13,7 @@ have git tags and GitHub releases. Times are MYT (UTC+8). How to cut a release: 
 ## [Unreleased]
 
 ### Changed
+- The team leader is credited by their public name, Chia_0u0, in the app, README and docs.
 - The Create, Explore Data, About, Learn and Listen-weight tests now also run on the emulated iPhone, iPad, Safari
   and Android devices (`PLAYWRIGHT_DEVICES=1`); one test no longer relies on Tab reaching buttons, which Safari
   skips by default.

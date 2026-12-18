@@ -12,7 +12,7 @@ test('About answers "why a jukebox?", lists the eight records and links the demo
   await expect(page.getByRole('region',{name:'Made for everyone'})).toContainText('Not yet tested with real screen-reader users');
   await expect(page.getByRole('region',{name:'How we used AI'})).toContainText('narration is an AI text-to-speech voice');
   const team=page.getByRole('region',{name:'Team BoboMimi'});
-  await expect(team).toContainText('Chia Yuen Kai (team leader) and Jacy Chiong Yet Suu');
+  await expect(team).toContainText('Chia_0u0 (team leader) and Jacy Chiong Yet Suu');
   await expect(team.getByRole('link',{name:/Watch the 30-second demo/})).toHaveAttribute('href','https://youtu.be/bZC6O_t4LHc');
   await expect(team.getByRole('link',{name:/Source code/})).toHaveAttribute('href','https://github.com/Yoriichi-0u0/TerraJuke-The-Earth-Information-Jukebox');
   await expect(page.locator('#sources')).toContainText('NASA GISS GISTEMP v4');
