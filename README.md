@@ -21,9 +21,9 @@ TerraJuke is a jukebox. Each NASA Earth visualization is a **record**: choose it
 
 The pages are Home (`/`, an introduction with a guided "how to listen" tour), Listen (`/listen`, the jukebox with every player; `?record=<id>` opens one record and `?guide=1` starts the on-player guide), Create (`/create`), Explore Data (`/data`), Learn (`/learn`, one listen-for question per record) and About (`/about`). `/listen?station=climate` and `/listen?station=arctic` open the guided [Earth Stations](docs/EARTH_STATIONS.md) stories. `/?legacy=1` still opens the original Earth FM app for old bookmarks; old climate/visual anchors and shared-mix query parameters remain compatible. What changed and when: [CHANGELOG.md](CHANGELOG.md) and [releases](docs/releases/). See [the submission draft](docs/SUBMISSION.md) and [the actual-user pilot protocol](docs/USER_TEST_PROTOCOL.md).
 
-| Team BoboMimi | Role | Username |
+| Team BoboMimi | Role | Space Apps username |
 | --- | --- | --- |
-| Chia_0u0 | Team leader | Chia_0u0 |
+| Chia_0u0 | Team leader | same |
 | Jacy Chiong Yet Suu | Team member | jacychiongys |
 
 ## Run

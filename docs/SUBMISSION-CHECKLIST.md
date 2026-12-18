@@ -18,7 +18,7 @@ everything that can be checked without signing in to the portal:
 | 8 | Everything in English | ✅ | App is English only; video has English captions |
 | 9 | Eligibility | ✅ | This repository is the submission (DECISION-LOG, 14 Nov 21:10; Jacy) |
 | 10 | Submitted project page shows **this** project (checked 19:20 in the signed-in browser pane, read-only, at Jacy's request) | ✅ | Team page `spaceappschallenge.org/2026/find-a-team/bobomimi/?tab=project`: title "TerraJuke: The Earth Information Jukebox"; summary, Project Demonstration https://youtu.be/bZC6O_t4LHc, Project https://terrajuke.vercel.app, details with the code link, SI text, NASA data and references all match [PORTAL-DRAFT.md](PORTAL-DRAFT.md). The 14 Nov draft text is gone. The page is also public signed out (title and both links served) |
-| 11 | Team, event, challenge | ✅ | Members: Chia_0u0 (owner) and Jacy Chiong; Local Event Bintulu, Malaysia; challenge The Earth Information Jukebox; profile shows "Projects Submitted: 1" |
+| 11 | Team, event, challenge | ✅ | Members: the team leader (owner) and Jacy Chiong; Local Event Bintulu, Malaysia; challenge The Earth Information Jukebox; profile shows "Projects Submitted: 1" |
 
 **Still for a person (Claude cannot see the signed-in portal):**
 
